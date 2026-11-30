@@ -32,7 +32,9 @@ jobs:
         
       - name: Setup Android SDK
         uses: android-actions/setup-android@v3
-        
+        with:
+          packages: ''
+          
       - name: Build project and run local and device tests
         run: |
          chmod +x test_all.sh
